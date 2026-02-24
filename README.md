@@ -1,4 +1,1 @@
 # ReactNativeBasics
-# pruebaTecnicaZascita
-# pruebaTecnicaZascita
-# pruebaTecnicaZascita
